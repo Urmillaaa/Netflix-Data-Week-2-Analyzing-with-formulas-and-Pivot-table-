@@ -1,1 +1,0 @@
-# Netflix-Data-Week-2-Analyzing-with-formulas-and-Pivot-table-
